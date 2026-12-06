@@ -23,7 +23,7 @@ namespace VRCMultiUploader
 
         public static PopupWindow Create(int amount)
         {
-            TextAsset package = AssetDatabase.LoadAssetAtPath<TextAsset>("Packages/com.i5ucc.vrcmultiuploader/package.json");
+            TextAsset package = AssetDatabase.LoadAssetAtPath<TextAsset>("Packages/com.unsignedcat.vrcmultiuploader/package.json");
             if (package != null)
             {
                 var json = JsonUtility.FromJson<PackageJson>(package.text);
@@ -58,7 +58,7 @@ namespace VRCMultiUploader
             infoBox.style.borderBottomRightRadius = 10;
             root.Add(infoBox);
 
-            toplabel = new Label($"- VRCMultiUploader v{version} by I5UCC -");
+            toplabel = new Label($"- VRCMultiUploader v{version} by unsignedcat -");
             toplabel.style.paddingTop = 7;
             toplabel.style.paddingBottom = 10;
             toplabel.style.paddingLeft = 20;
