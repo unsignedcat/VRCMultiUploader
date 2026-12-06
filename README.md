@@ -25,7 +25,7 @@ Either download the latest release from [here](https://github.com/unsignedcat/VR
 [<img src="https://github.com/unsignedcat/VRCMultiUploader/assets/43730681/7130b744-dcb7-4525-a62c-9bad41331c1c"  width="102" height="35">](https://unsignedcat.github.io/vpm/VRCMultiUploader.html) <br>
 or <br>
 
-[<img src="https://user-images.githubusercontent.com/43730681/235304229-ce2b4689-4945-4282-967e-40bfbf8ebf54.png" height="35">](https://unsignedcat.github.io/vpm/main.html) <br>
+[<img src=".github/add-repo-to-vcc.png" height="35">](https://unsignedcat.github.io/vpm/main.html) <br>
 
 <details>
   <summary>Manually adding to VCC:</summary>
